@@ -1,0 +1,5 @@
+=== Hasil Penghitungan ===
+Jumlah Kata: 120
+Jumlah Karakter: 949
+Jumlah Kalimat: 8
+Jumlah Paragraf: 8
